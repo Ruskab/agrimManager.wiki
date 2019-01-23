@@ -1,5 +1,6 @@
 # Api services
 
+
 ## Clients
 
 ### POST /clients
@@ -35,4 +36,24 @@
 - 200 OK 
 - 404 NOT_FOUND
 --- 
+
+## Vehicles
+### POST /vehicles
+#### Parámetros del cuerpo
+- `registrationPlate`: String (**requerido**)
+- `brand`: String
+- `clientId`: int
+#### Respuesta
+- 200 OK 
+  - `id`: String
+- 403 BAD_REQUEST
+---
+
+### GET /vehicles
+#### Parámetros del cuerpo
+#### Respuesta
+- 200 OK 
+- 403 BAD_REQUEST
+- 404 NOT_FOUND
+---
 
