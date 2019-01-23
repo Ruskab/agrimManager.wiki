@@ -18,7 +18,8 @@
 - 200 OK 
 - 403 BAD_REQUEST
 - 404 NOT_FOUND
---- 
+---
+ 
 ### PUT /clients/{id}
 #### Parámetros del cuerpo
 - `nombreCompleto`: String (**requerido**)
@@ -26,6 +27,13 @@
 #### Respuesta
 - 200 OK 
 - 403 BAD_REQUEST
+- 404 NOT_FOUND
+--- 
+
+### DELETE /clients/{id}
+#### Parámetros del cuerpo
+#### Respuesta
+- 200 OK 
 - 404 NOT_FOUND
 --- 
 
