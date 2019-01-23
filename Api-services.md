@@ -2,6 +2,7 @@
 
 1. [Clients](../wiki/Api-services#clients)
 2. [Vehicles](../wiki/Api-services#vehicles)
+3. [Interventions](../wiki/Api-services#Interventions)
 
 
 ## Clients
@@ -60,3 +61,15 @@
 - 404 NOT_FOUND
 ---
 
+## Interventions
+### POST /Interventions
+#### Parámetros del cuerpo
+- `title`: String (**requerido**)
+- `State`: String
+- `vehicleId`: int
+- `workId`: int
+#### Respuesta
+- 200 OK 
+  - `id`: String
+- 403 BAD_REQUEST
+---
