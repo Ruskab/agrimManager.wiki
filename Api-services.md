@@ -3,6 +3,7 @@
 1. [Clients](../wiki/Api-services#clients)
 2. [Vehicles](../wiki/Api-services#vehicles)
 3. [Interventions](../wiki/Api-services#Interventions)
+3. [Mechanics](../wiki/Api-services#Mechanics)
 
 
 ## Clients
@@ -68,6 +69,27 @@
 - `State`: String
 - `vehicleId`: int
 - `workId`: int
+#### Respuesta
+- 200 OK 
+  - `id`: String
+- 403 BAD_REQUEST
+---
+
+### GET /Interventions
+#### Parámetros del cuerpo
+- `vehicleId`: int
+- `mechanicId`: int
+#### Respuesta
+- 200 OK 
+- 403 BAD_REQUEST
+- 404 NOT_FOUND
+---
+
+## Mechanics
+### POST /Mechanics
+#### Parámetros del cuerpo
+- `name`: String (**requerido**)
+- `password`: String
 #### Respuesta
 - 200 OK 
   - `id`: String
