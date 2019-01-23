@@ -1,7 +1,7 @@
 # Api services
 
 1. [Clients](../wiki/Api-services#clients)
-2. [Vehicles](../wiki/Api-services#clients)
+2. [Vehicles](../wiki/Api-services#vehicles)
 
 
 ## Clients
