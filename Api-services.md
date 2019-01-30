@@ -25,6 +25,13 @@
 - 403 BAD_REQUEST
 - 404 NOT_FOUND
 ---
+
+### GET /clients/{id}
+#### Parámetros del cuerpo
+#### Respuesta
+- 200 OK 
+- 404 NOT_FOUND
+--- 
  
 ### PUT /clients/{id}
 #### Parámetros del cuerpo
