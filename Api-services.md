@@ -79,6 +79,12 @@
 - 404 NOT_FOUND
 ---
 
+### DELETE /vehicles/{id}
+#### Respuesta
+- 200 OK 
+- 404 NOT_FOUND
+--- 
+
 ## Interventions
 ### POST /Interventions
 #### Parámetros del cuerpo
