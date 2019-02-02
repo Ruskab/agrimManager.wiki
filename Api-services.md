@@ -52,8 +52,19 @@
 ### POST /vehicles
 #### Parámetros del cuerpo
 - `registrationPlate`: String (**requerido**)
+- `clientId`: int (**requerido**)
 - `brand`: String
-- `clientId`: int
+- `KMS`: String
+- `BodyOnFrame`: String
+- `lastRevisionDate`: String
+- `ItvDate`: String
+- `nextItvDate`: String
+- `airFilterReference`: String
+- `oilFilterReference`: String
+- `fuelFilter`: String
+- `motorOil`: String
+
+
 #### Respuesta
 - 200 OK 
   - `id`: String
