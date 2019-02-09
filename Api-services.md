@@ -28,7 +28,15 @@
 
 ### GET /clients/{id}
 #### Respuesta
+- 200 OK
+- 403 BAD_REQUEST 
+- 404 NOT_FOUND
+--- 
+
+### GET /clients/{id}/vehicles
+#### Respuesta
 - 200 OK 
+- 403 BAD_REQUEST
 - 404 NOT_FOUND
 --- 
  
