@@ -116,6 +116,12 @@
 - 404 NOT_FOUND
 ---
 
+### DELETE /interventions/{id}
+#### Respuesta
+- 200 OK 
+- 404 NOT_FOUND
+--- 
+
 ## Mechanics
 ### POST /Mechanics
 #### Parámetros del cuerpo
