@@ -132,3 +132,19 @@
   - `id`: String
 - 403 BAD_REQUEST
 ---
+
+## Mechanics
+### POST /Mechanics/{id}/Interventions
+#### Parámetros del cuerpo
+- `title`: String 
+- `state`: String (**requerido**)
+- `vehicleId`: String 
+- `startPeriod`: String
+- `endPeriod`: String  
+- `workId`: String 
+#### Respuesta
+- 200 OK 
+  - `id`: String
+- 403 BAD_REQUEST
+---
+
