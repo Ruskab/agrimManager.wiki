@@ -123,6 +123,16 @@
 --- 
 
 ## Mechanics
+### PATCH /Interventions/{id}/reparating-pack
+#### Parámetros del cuerpo
+- `reparating-pack`: String 
+#### Respuesta
+- 200 OK 
+- 403 BAD_REQUEST
+- 404 NOT_FOUND
+---
+
+## Mechanics
 ### POST /Mechanics
 #### Parámetros del cuerpo
 - `name`: String (**requerido**)
