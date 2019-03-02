@@ -122,7 +122,6 @@
 - 404 NOT_FOUND
 --- 
 
-## Mechanics
 ### PATCH /Interventions/{id}/reparating-pack
 #### Parámetros del cuerpo
 - `reparating-pack`: String 
@@ -143,7 +142,6 @@
 - 403 BAD_REQUEST
 ---
 
-## Mechanics
 ### POST /Mechanics/{id}/Interventions
 #### Parámetros del cuerpo
 - `title`: String 
