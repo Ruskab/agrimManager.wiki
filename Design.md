@@ -1,1 +1,1 @@
-# Design
+![Diseño de la aplicación ](https://user-images.githubusercontent.com/16058725/54881954-96c21800-4e55-11e9-93c9-259cd60353eb.png)# Design
