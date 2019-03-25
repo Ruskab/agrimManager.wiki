@@ -6,6 +6,7 @@
 #### Glosario de términos
 * Intervention
 * Repairing Pack
+* Cafre
 
 ### Salidas
 #### Actores
