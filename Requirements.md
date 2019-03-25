@@ -1,7 +1,11 @@
 # Requisitos
 ## 1 Encontrar actores y casos de uso
 ### Entradas
-#### Modelo de dominio 
+#### Modelo de dominio
+
+#### Glosario de términos
+* Intervention
+* Repairing Pack
 
 ### Salidas
 #### Actores
