@@ -1,16 +1,20 @@
 # Requisitos
+## 1 Encontrar actores y casos de uso
+### Entradas
+#### Modelo de dominio 
 
-## Actores
+### Salidas
+#### Actores
 * Mecánico
 * Administrador
 * Tiempo
 * Developer
 
-## Casos de uso
+#### Casos de uso
 Especificación de secuencias de **interacciones** incluyendo **variaciones**, que el sistema puede realizar y que dan un resultado observable de interes a un actor particular.
 
-### Gestión de vehículos
+##### Gestión de vehículos
 ![Casos de uso](https://user-images.githubusercontent.com/16058725/54843577-fe9d2500-4cd4-11e9-90c5-cf276b8abe64.png)
 
-### Developer
+##### Developer
 ![image](https://user-images.githubusercontent.com/16058725/54883757-73a16380-4e69-11e9-9f22-ee08e4a16fa9.png)
