@@ -2,7 +2,7 @@
 ## 1 Encontrar actores y casos de uso
 ### Entradas
 #### Modelo de dominio
-
+![](https://github.com/Ruskab/agrimManager/issues/37#issuecomment-476383384)
 #### Glosario de términos
 * Intervention
 * Repairing Pack
