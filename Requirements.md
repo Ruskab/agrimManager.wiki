@@ -3,17 +3,25 @@
 ### Entradas
 #### Modelo de dominio
 ![](https://user-images.githubusercontent.com/16058725/54955150-cc95f800-4f4c-11e9-9973-8e7d40df9c1a.png)
-#### Glosario de términos
-* Intervention
-* Repairing Pack
-* Caffe
-
+#### Lista de características
+* Ecosistema Java EE
+* Aplicación web
+#### Requisitos no funcionales
+* Pocos clicks
+* fácil de usar
+* Usable desde Ordenador y aplicación móvil
 ### Salidas
 #### Actores
 * Mecánico
 * Administrador
 * Tiempo
 * Developer
+
+#### Glosario de términos
+* Intervention
+* Repairing Pack
+* Caffe
+
 
 #### Casos de uso
 Especificación de secuencias de **interacciones** incluyendo **variaciones**, que el sistema puede realizar y que dan un resultado observable de interes a un actor particular.
@@ -23,3 +31,4 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 
 ##### Developer
 ![image](https://user-images.githubusercontent.com/16058725/54883757-73a16380-4e69-11e9-9f22-ee08e4a16fa9.png)
+
