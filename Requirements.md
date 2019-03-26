@@ -32,3 +32,11 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 ##### Developer
 ![image](https://user-images.githubusercontent.com/16058725/54883757-73a16380-4e69-11e9-9f22-ee08e4a16fa9.png)
 
+#### Requisitos funcionales
+1. Registrar usuarios al sistema
+2. Consultar una ficha de vehículo existente.
+3. Consultar listado de todas las fichas de vehículo existentes 
+4. Filtrar por nombre de Cliente al consultar
+5. Modificar información de fichas de vehículo existentes
+6. Crear nueva ficha de vehículo
+7. Eliminar ficha de vehículo
