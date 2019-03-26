@@ -40,3 +40,5 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 5. Modificar información de fichas de vehículo existentes
 6. Crear nueva ficha de vehículo
 7. Eliminar ficha de vehículo
+
+## 2 Priorizar casos de uso [Arquitecto]
