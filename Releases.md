@@ -8,6 +8,11 @@
 5. Subir el tag al repositorio remoto: `git push origin release-1.0-0`
 6. Merge `release-1.0` into `master` 
 
+**Ejemplo primera release**
+
+![image](https://user-images.githubusercontent.com/16058725/56422519-2d90c180-62a8-11e9-8778-5bee4da79d82.png)
+
+
 ## Para posteriores liberaciónes
 * para fusionar master con release-1.2 : `git reset --hard <commit-release-1.2>`
 * forzar la subida a remoto sin fast forward : `git push --force origin master`
