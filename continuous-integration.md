@@ -9,7 +9,7 @@ Cada integración de código es verificada por una construcción automatizada. E
 ## Entornos 
 ### Entorno de producción
 entorno en el que se ejecuta la aplicación para su explotación.
-"Deploy Computer" https://agrim-manager.herokuapp.com
+"Deploy Computer"
 	
 ### Entorno de pre-producción
 simulación del entorno de producción, con las características de las maquinas del usuario final. Con el objetivo de realizar pruebas (aceptación y ...) para evitar desastres en el entorno de producción."Continuous Integration Computer" Travis Server
@@ -25,5 +25,5 @@ es el entorno del local del desarrollador, el ordenador donde se implementa nuev
 * Automatizar las construcciones
 * Automatizar los despliegues
 * Probar en un entorno de pre-produccion 
--Facilitar la obtención del ultimo ejecutable -> releases
--Mantenerse informado sobre el estado del proyecto -> Travis (radiador de información) 
+* Facilitar la obtención del ultimo ejecutable -> releases
+* Mantenerse informado sobre el estado del proyecto -> Travis (radiador de información) 
