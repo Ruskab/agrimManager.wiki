@@ -1,1 +1,9 @@
-# Analisis
+# Análisis
+Flujo de trabajo en el que se analizan los requisitos del proceso anterior de requisitos, lograr una comprensión mas precisa de los requisitos y empezar a estructurar el sistema. 
+
+En este proceso empezamos a partir el código que hará falta en distintas clases a alto nivel. (Nombre de clases y nombre de métodos). Consta de las siguientes actividades:
+
+## 1 Analizar la arquitectura [Arquitecto]
+
+## 2 Analizar casos de uso
+Proponer para cierto caso de uso las clases necesarias, para que entre ellas se repartan las responsabilidades. (Modelo, Vista, Controlador).
