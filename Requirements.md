@@ -42,3 +42,7 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 7. Eliminar ficha de vehículo
 
 ## 2 Priorizar casos de uso [Arquitecto]
+
+## 4 Detallar casos de uso
+
+## Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
