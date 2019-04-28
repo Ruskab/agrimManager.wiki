@@ -45,4 +45,4 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 
 ## 4 Detallar casos de uso
 
-## Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
+## 5 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
