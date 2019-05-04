@@ -71,6 +71,7 @@ Mediante los perfiles yo puedo especificar `properties` diferentes para cada ent
 
 ![image](https://user-images.githubusercontent.com/16058725/57178303-5ac79d00-6e6e-11e9-8872-182e5d9fe5c8.png)
 
+Lo que me permite por ejemplo especificar bases de datos diferentes dependiendo del entorno en el que me encuentre.
 
 
 
