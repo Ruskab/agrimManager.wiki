@@ -27,3 +27,12 @@ es el entorno del local del desarrollador, el ordenador donde se implementa nuev
 * Probar en un entorno de pre-produccion 
 * Facilitar la obtención del ultimo ejecutable -> releases
 * Mantenerse informado sobre el estado del proyecto -> Travis (radiador de información) 
+
+### Ejemplo en este proyecto
+
+## Github CI
+* unit tests + Integrations tests (sin desplegar la aplicación)
+* test de Integración atacando a la API (en la aplicación delplegada en un tomcat en docker)
+
+## Travis CI
+* Todos los tests (en la aplicación delplegada en un tomcat en docker)
