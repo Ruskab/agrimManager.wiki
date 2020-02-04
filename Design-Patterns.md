@@ -4,4 +4,11 @@
 
 ## DAO
 
-## Front Controller
+## Front Controller ???
+
+## Gateway 
+
+## Builder
+
+## Factory
+
