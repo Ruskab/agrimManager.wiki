@@ -1,3 +1,10 @@
+# Excepciones
+[Poner mi diagrama de excepciones]
+
+![image](https://user-images.githubusercontent.com/16058725/73779239-ba036680-478c-11ea-8056-f5cf844c9cb5.png)
+
+![image](https://user-images.githubusercontent.com/16058725/73779311-d7383500-478c-11ea-8532-7951d0683381.png)
+
 # Exception handling
 
 # Excepciones de la API
