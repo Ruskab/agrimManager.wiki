@@ -3,7 +3,7 @@ Flujo de trabajo en el que se analizan los requisitos del proceso anterior de re
 
 En este proceso empezamos a partir el código que hará falta en distintas clases a alto nivel. (Nombre de clases y nombre de métodos). Consta de las siguientes actividades:
 
-## 1 Analizar la arquitectura [Arquitecto]
+## 1 Analizar la arquitectura [Rol Arquitecto]
 
 ## 2 Analizar casos de uso
 Proponer para cierto caso de uso las clases necesarias, para que entre ellas se repartan las responsabilidades. (Modelo, Vista, Controlador).
