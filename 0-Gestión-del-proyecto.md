@@ -30,8 +30,7 @@ Las labels de github se usan para clasificar el trabajo.
 
 * **config** para referiste a gestion de las dependencias, configuraciones necesarias para que la aplicación y el entorno
 * **refactor** representan las actividades llevadas a cabo para mejorar la calidad del codigo
-* **hotfix** identifican los tareas que solucionan errores ocurridos en una versión de la aplicación ya despliegada.
+* **hotfix** identifican los tareas que solucionan errores ocurridos en una versión de la aplicación ya despliegada. funcione correctamete. 
 
- funcione correctamete. 
 ![image](https://user-images.githubusercontent.com/16058725/74554288-744b5880-4f59-11ea-8c88-d853691bc010.png)
 
