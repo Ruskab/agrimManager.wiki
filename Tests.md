@@ -9,7 +9,9 @@
 ### Dobles o Mocks 
 
 ## Tests de integración 
-* `ApiControllerIT` : comprueba el flujo desde que se hace la peticion a la API hasta que se accede a la base de datos. Hace uso de librerias externas para conectarse a la API y a la base de datos. Por lo tanto son de integración
+* `ApiControllerIT` : comprueba el flujo desde que se hace la peticion a la API hasta que se accede a la base de datos. Hace uso de librerias externas para conectarse a la API y a la base de datos. Por lo tanto son de integración.
+
+Los tests que atacan a la base de datos, primero se realiza un setUp o en el que se busca una forma de preparar la base de datos con la información que necesitemos (preparar el contexto), luego invocar el método que lance la consulta real a la base de datos, y validar los resultados. Finalmente despues de cada test se limpia la base de datos, para no crear acoplamiento entre diferentes tests
 
 ## Test de aceptación
 Simulan ser un cliente que interacciona con nuestra aplicación. Entrarán en juego todas las implementaciones reales para comprobar que todo el flujo y la integración con la infraestructura se producen satisfactoriamente. 
