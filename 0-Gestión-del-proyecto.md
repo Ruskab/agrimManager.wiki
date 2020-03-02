@@ -11,8 +11,16 @@ Ejemplos:
 # Roles
 Define las responsabilidades y el comportamiento de un individuo o conjunto de individuos
 
+* Developer
+* DevOps
+* Arquitecto
+* Analista de requisitos
+
 # Actividades / Issues
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
+
+Ejemplos:
+*  [Implementar Authentificación para la API](https://github.com/Ruskab/agrimManager/issues/81)
 
 # Tablero kanban
 Para organizar el trabajo se usa un [tablero kanban](https://github.com/Ruskab/agrimManager/projects/1) con tres columnas. Que representan el flujo que siguie cada actividad / issue que se realiza para este proyecto
