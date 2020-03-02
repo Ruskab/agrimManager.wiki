@@ -20,7 +20,11 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
 Ejemplos:
-*  [Implementar Authentificación para la API](https://github.com/Ruskab/agrimManager/issues/81)
+* [Implementar Authentificación para la API](https://github.com/Ruskab/agrimManager/issues/81)
+* [Configuracion: integrar con Selenium para tests](https://github.com/Ruskab/agrimManager/issues/71)
+* [Analisis: gestion de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/64)
+* [Diseño : gestión de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/65)
+* [Implementación : login de usuarios](https://github.com/Ruskab/agrimManager/issues/66)
 
 # Tablero kanban
 Para organizar el trabajo se usa un [tablero kanban](https://github.com/Ruskab/agrimManager/projects/1) con tres columnas. Que representan el flujo que siguie cada actividad / issue que se realiza para este proyecto
