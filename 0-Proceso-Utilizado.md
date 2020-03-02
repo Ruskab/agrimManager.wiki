@@ -40,3 +40,6 @@ Ejemplos:
 * [Analisis: gestion de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/64)
 * [Diseño : gestión de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/65)
 * [Implementación : login de usuarios](https://github.com/Ruskab/agrimManager/issues/66)
+
+## Gestión del proyecto
+[gestion del proyecto](https://github.com/Ruskab/agrimManager/wiki/0-Gestion-del-proyecto)
