@@ -4,7 +4,7 @@ Pieza de información que es producida o modificada por un proceso.
 Ejemplos:
 * [modelo de dominio](https://user-images.githubusercontent.com/16058725/54955150-cc95f800-4f4c-11e9-9973-8e7d40df9c1a.png)
 * [Casos de uso](https://user-images.githubusercontent.com/16058725/54843577-fe9d2500-4cd4-11e9-90c5-cf276b8abe64.png)
-* [https://user-images.githubusercontent.com/16058725/54881954-96c21800-4e55-11e9-93c9-259cd60353eb.png](Diseño de la aplicación)
+* [Diseño de la aplicación](https://user-images.githubusercontent.com/16058725/54881954-96c21800-4e55-11e9-93c9-259cd60353eb.png)
 * [Diseño de la base de datos](https://user-images.githubusercontent.com/16058725/48664196-4ac42880-ea9b-11e8-860c-1c8610d95c49.png)
 * [Diagrama de Integración continua y despliegue continuo](https://user-images.githubusercontent.com/16058725/55355842-b39bc280-54c9-11e9-8973-101f3d87758b.png)
 
