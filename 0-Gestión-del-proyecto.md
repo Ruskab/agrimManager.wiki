@@ -19,6 +19,20 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 # Actividades / Issues
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
+## Disciplina de analisis
+* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aanalisis)
+
+## Disciplina de requisitos
+* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Arequirements)
+
+## Disciplina de diseño
+* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Adesign)
+
+## Disciplina de Implementación
+* [Actividades/Issues](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aissue)
+* [Actividedes de configuracion/Sistemas](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aconfig)
+
+
 Ejemplos:
 * [Implementar Authentificación para la API](https://github.com/Ruskab/agrimManager/issues/81)
 * [Configuracion: integrar con Selenium para tests](https://github.com/Ruskab/agrimManager/issues/71)
