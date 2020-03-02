@@ -19,6 +19,9 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 # Actividades / Issues
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
+## Disciplina del Modelado del dominio
+* [modelado del dominio](https://github.com/Ruskab/agrimManager/wiki/0-Modelado-del-dominio)
+
 ## Disciplina de analisis
 * [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aanalisis)
 
