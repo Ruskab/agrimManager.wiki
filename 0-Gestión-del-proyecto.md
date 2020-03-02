@@ -22,6 +22,7 @@ Una unidad de trabajo que puede ser realizada por un rol individual y que produc
 Ejemplos:
 * [Implementar Authentificación para la API](https://github.com/Ruskab/agrimManager/issues/81)
 * [Configuracion: integrar con Selenium para tests](https://github.com/Ruskab/agrimManager/issues/71)
+* [requisitos: gestión de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/63)
 * [Analisis: gestion de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/64)
 * [Diseño : gestión de registro de usuarios](https://github.com/Ruskab/agrimManager/issues/65)
 * [Implementación : login de usuarios](https://github.com/Ruskab/agrimManager/issues/66)
