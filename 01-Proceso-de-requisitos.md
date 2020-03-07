@@ -1,6 +1,8 @@
 # Requisitos
 ## 1 Encontrar actores y casos de uso
 ### Entradas
+#### Modelo de dominio
+* [modelo de dominio](https://github.com/Ruskab/agrimManager/wiki/00-Modelado-del-dominio)
 #### Lista de características
 * Ecosistema Java EE
 * Aplicación web
@@ -9,6 +11,8 @@
 * fácil de usar
 * Usable desde Ordenador y aplicación móvil
 ### Salidas
+* Modelo de casos de uso
+
 #### Actores
 * Mecánico
 * Administrador
