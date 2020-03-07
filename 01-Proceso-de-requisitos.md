@@ -11,7 +11,7 @@
 * fácil de usar
 * Usable desde Ordenador y aplicación móvil
 ### Salidas
-* Modelo de casos de uso
+* [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
 
 #### Actores
 * Mecánico
