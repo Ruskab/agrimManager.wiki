@@ -44,6 +44,15 @@ Especificación de secuencias de **interacciones** incluyendo **variaciones**, q
 7. Eliminar ficha de vehículo
 
 ## 2 Priorizar casos de uso [Arquitecto]
+* Se han priorizado los requisitos en función del riesgo, los mas prioritarios han sido los mas importantes para poder establecer una base de la arquitectura de la aplicación y aquellos que requirian de uso de tecnologias mas complejas, para ver como encajaba en el software final a desarrollar.
+
+Los primeros requisitos priritarios han sido:
+1. crear clientes en el sistema
+2. leer cliente existente
+3. actualizar informacion de un cliente
+4. eliminar cliente
+
+Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer la arquitectura por capas de la aplicación, elegir la tecnologia utitilizada para persistencia (JPA hibernate) etc...
 
 ## 4 Detallar casos de uso
 
