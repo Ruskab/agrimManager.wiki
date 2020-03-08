@@ -19,6 +19,8 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 # Actividades / Issues
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
+
+# Disciplinas
 ## Disciplina del Modelado del dominio
 `Consiste en describir los conceptos mas importantes del contexto en el que esta la aplicación. Como los objetos de negocio que representan cosas que son manipuladas en un negocio, objetos del mundo real de los que la aplicación tiene que hacer seguimiento y los eventos que ocurrirán o han ocurrido. Todo ello para comprender la estructura y dinámica de la organización en la que el sistema se desarrollará, comprender los problemas actuales de la organización`
 `destino e identificar mejoras potenciales, asegurar que clientes, usuarios finales y desarrolladores`
