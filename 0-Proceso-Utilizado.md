@@ -20,6 +20,13 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
 ## Disciplina del Modelado del dominio
+Consiste en describir los conceptos mas importantes del contexto en el que esta la aplicación. Como los objetos de negocio que representan cosas que son manipuladas en un negocio, objetos del mundo real de los que la aplicación tiene que hacer seguimiento y los eventos que ocurrirán o han ocurrido. Todo ello para comprender la estructura y dinámica de la organización en la que el sistema se desarrollará, comprender los problemas actuales de la organización
+destino e identificar mejoras potenciales, asegurar que clientes, usuarios finales y desarrolladores
+tienen una comprensión común de la organización destino y obtener los requisitos del sistema para apoyar a la
+organización de destino. **(modificar descripcion)**
+
+Para ello se ha tenido una reunión con el responsable del taller donde me ha explicado como funciona el trabajo en el taller. Se han respetado el mismo vocabulario que usa el cliente para definir los objetos de dominio. y como salida de la actividad se han obtenido algunos diagramas, y el glosario de terminos.
+
 * [modelado del dominio](https://github.com/Ruskab/agrimManager/wiki/00-Modelado-del-dominio)
 
 ## Disciplina de analisis
