@@ -6,7 +6,7 @@
 * [Requisitos no funcionales](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
 ### Actividades
-* Ejemplo #69
+* Ejemplo # 69
 * Ejemplo #63
 * Ejemplo #101
 
