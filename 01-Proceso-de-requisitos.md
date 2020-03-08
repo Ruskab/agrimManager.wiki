@@ -32,7 +32,6 @@
 
 
 ## 2 Priorizar casos de uso [Arquitecto]
-* Se han priorizado los requisitos en función del riesgo, los mas prioritarios han sido los mas importantes para poder establecer una base de la arquitectura de la aplicación y aquellos que requirian de uso de tecnologias mas complejas, para ver como encajaba en el software final a desarrollar.
 
 Los primeros requisitos priritarios han sido:
 1. crear clientes en el sistema
