@@ -24,24 +24,12 @@
 * Repairing Pack
 * Caffe
 
-
-#### Casos de uso
-* [casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
-
 ##### Gestión de vehículos
 ![Casos de uso](https://user-images.githubusercontent.com/16058725/54843577-fe9d2500-4cd4-11e9-90c5-cf276b8abe64.png)
 
 ##### Developer
 ![image](https://user-images.githubusercontent.com/16058725/54883757-73a16380-4e69-11e9-9f22-ee08e4a16fa9.png)
 
-#### Requisitos funcionales
-1. Registrar usuarios al sistema
-2. Consultar una ficha de vehículo existente.
-3. Consultar listado de todas las fichas de vehículo existentes 
-4. Filtrar por nombre de Cliente al consultar
-5. Modificar información de fichas de vehículo existentes
-6. Crear nueva ficha de vehículo
-7. Eliminar ficha de vehículo
 
 ## 2 Priorizar casos de uso [Arquitecto]
 * Se han priorizado los requisitos en función del riesgo, los mas prioritarios han sido los mas importantes para poder establecer una base de la arquitectura de la aplicación y aquellos que requirian de uso de tecnologias mas complejas, para ver como encajaba en el software final a desarrollar.
