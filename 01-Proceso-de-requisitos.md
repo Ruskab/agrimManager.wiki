@@ -6,9 +6,9 @@
 * [Requisitos no funcionales](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
 ### Actividades
-* Ejemplo # 69
-* Ejemplo #63
-* Ejemplo #101
+* [issue 69](https://github.com/Ruskab/agrimManager/issues/69)
+* [issue 63](https://github.com/Ruskab/agrimManager/issues/63)
+* [issue 101](https://github.com/Ruskab/agrimManager/issues/101)
 
 ### Salidas
 * [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
@@ -22,15 +22,33 @@
 * Requisitos no funcionales
 * [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
+### Actividades
+* [issue 103](https://github.com/Ruskab/agrimManager/issues/103)
+
 ### Salidas
 * Marcados en azul los casos de uso mas prioritarios [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
-
-Ejemplo : https://github.com/Ruskab/agrimManager/issues/103
 
 Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer la arquitectura por capas de la aplicación, elegir la tecnologia utitilizada para persistencia (JPA hibernate) etc...
 
 ## 3 Detallar casos de uso
-Ejemplo: https://github.com/Ruskab/agrimManager/issues/102
+### Entradas 
+* [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
+* Requisitos no funcionales
+* [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+* [Requisitos no funcionales](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+
+### Actividades
+* [issue 102](https://github.com/Ruskab/agrimManager/issues/102)
+
+### Salidas
+* [Ejemplo](https://user-images.githubusercontent.com/16058725/57192150-7fcf1500-6f2d-11e9-8f2b-3c6e1bb2f63f.png)
+
 
 ## 4 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
-Ejemplo: https://github.com/Ruskab/agrimManager/issues/102
+### Entradas
+
+### Actividades
+* [Issue 104](https://github.com/Ruskab/agrimManager/issues/104)
+
+### Salidas
+[Ejemplo](https://user-images.githubusercontent.com/16058725/57192281-f4ef1a00-6f2e-11e9-883e-0b873a67428b.png)
