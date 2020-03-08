@@ -22,23 +22,14 @@
 #### Glosario de términos
 [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
-##### Gestión de vehículos
-![Casos de uso](https://user-images.githubusercontent.com/16058725/54843577-fe9d2500-4cd4-11e9-90c5-cf276b8abe64.png)
-
-##### Developer
-![image](https://user-images.githubusercontent.com/16058725/54883757-73a16380-4e69-11e9-9f22-ee08e4a16fa9.png)
-
 
 ## 2 Priorizar casos de uso [Arquitecto]
-
-Los primeros requisitos priritarios han sido:
-1. crear clientes en el sistema
-2. leer cliente existente
-3. actualizar informacion de un cliente
-4. eliminar cliente
+Ejemplo : https://github.com/Ruskab/agrimManager/issues/103
 
 Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer la arquitectura por capas de la aplicación, elegir la tecnologia utitilizada para persistencia (JPA hibernate) etc...
 
 ## 3 Detallar casos de uso
+Ejemplo: https://github.com/Ruskab/agrimManager/issues/102
 
 ## 4 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
+Ejemplo: https://github.com/Ruskab/agrimManager/issues/102
