@@ -1,26 +1,14 @@
 # Requisitos
 ## 1 Encontrar actores y casos de uso
 ### Entradas
-#### Modelo de dominio
 * [modelo de dominio](https://github.com/Ruskab/agrimManager/wiki/00-Modelado-del-dominio)
-#### Lista de características
-* Ecosistema Java EE
-* Aplicación web
-#### Requisitos no funcionales
-* Pocos clicks
-* fácil de usar
-* Usable desde Ordenador y aplicación móvil
+* [Lista de caracteristicas](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+* [Requisitos no funcionales](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+
 ### Salidas
 * [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
-
-#### Actores
-* Mecánico
-* Administrador
-* Tiempo
-* Developer
-
-#### Glosario de términos
-[glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+* [Actores](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+* [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
 
 ## 2 Priorizar casos de uso [Arquitecto]
