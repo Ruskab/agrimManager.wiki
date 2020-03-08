@@ -28,10 +28,13 @@ Una unidad de trabajo que puede ser realizada por un rol individual y que produc
 Para ello se ha tenido una reunión con el responsable del taller donde me ha explicado como funciona el trabajo en el taller. Se han respetado el mismo vocabulario que usa el cliente para definir los objetos de dominio. y como salida de la actividad se han obtenido algunos diagramas, y el glosario de terminos.
 
 * [modelado del dominio](https://github.com/Ruskab/agrimManager/wiki/00-Modelado-del-dominio)
+* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Arequirements)
+
 
 ## Disciplina de requisitos
-`Es el flujo de trabajo cuyo principal propósito es dirigir el desarrollo hacia el **sistema correcto** describiendo los requisitos del sistema de tal forma que se alcance el acuerdo entre el cliente, usuarios y desarrolladores sobre lo que el sistema debería hacer. /!\`
 
+[proceso de requisitos](https://github.com/Ruskab/agrimManager/wiki/01-Proceso-de-requisitos)
+`Es el flujo de trabajo cuyo principal propósito es dirigir el desarrollo hacia el **sistema correcto** describiendo los requisitos del sistema de tal forma que se alcance el acuerdo entre el cliente, usuarios y desarrolladores sobre lo que el sistema debería hacer. /!\`
 
 `**Objetivos** Establecer y mantener el acuerdo con los clientes y otros implicados sobre lo que el sistema debería hacer
 Proveer a los desarrolladores del sistema con un mejor comprensión del los requisitos del sistema
@@ -44,7 +47,6 @@ Proveer las bases para planificar los contenidos técnicos de cada iteración /!
 
 ### 2 Priorizar casos de uso
 
-* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Arequirements)
 
 ## Disciplina de analisis
 * [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aanalisis)
