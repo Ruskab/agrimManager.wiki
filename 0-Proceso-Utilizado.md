@@ -46,7 +46,7 @@ Proveer las bases para planificar los contenidos técnicos de cada iteración /!
 `Encontrar actores, consiste en encontrar entidades externas que interactuan directamente con el sistema, y encontrar casos de uso, es realizar una especificación de secuencias de acciones, incluyendo variaciones, que el sistema puede realizar y que dan un resultado observable de interés a un actor particular. descritos a alto nivel`
 
 ### 2 Priorizar casos de uso
-
+Se han priorizado los requisitos en función del riesgo, los mas prioritarios han sido los mas importantes para poder establecer una base de la arquitectura de la aplicación y aquellos que requirian de uso de tecnologias mas complejas, para ver como encajaba en el software final a desarrollar.
 
 ## Disciplina de analisis
 * [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aanalisis)
