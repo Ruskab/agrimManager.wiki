@@ -24,6 +24,14 @@
 
 
 ## 2 Priorizar casos de uso [Arquitecto]
+### Entradas
+* [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
+* Requisitos no funcionales
+* [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
+
+### Salidas
+* Marcados en azul los casos de uso mas prioritarios [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
+
 Ejemplo : https://github.com/Ruskab/agrimManager/issues/103
 
 Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer la arquitectura por capas de la aplicación, elegir la tecnologia utitilizada para persistencia (JPA hibernate) etc...
