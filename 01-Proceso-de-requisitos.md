@@ -41,6 +41,6 @@ Los primeros requisitos priritarios han sido:
 
 Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer la arquitectura por capas de la aplicación, elegir la tecnologia utitilizada para persistencia (JPA hibernate) etc...
 
-## 4 Detallar casos de uso
+## 3 Detallar casos de uso
 
-## 5 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
+## 4 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
