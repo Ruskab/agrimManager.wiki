@@ -54,4 +54,4 @@ Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer
 * [Issue 104](https://github.com/Ruskab/agrimManager/issues/104)
 
 ### Salidas
-[Ejemplo RQ4](https://user-images.githubusercontent.com/16058725/57192281-f4ef1a00-6f2e-11e9-883e-0b873a67428b.png)
+* [Ejemplo RQ4](https://user-images.githubusercontent.com/16058725/57192281-f4ef1a00-6f2e-11e9-883e-0b873a67428b.png)
