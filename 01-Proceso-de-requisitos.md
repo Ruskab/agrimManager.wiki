@@ -32,7 +32,6 @@ Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer
 ## 3 Detallar casos de uso
 ### Entradas 
 * [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
-* Requisitos no funcionales
 * [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 * [Requisitos no funcionales](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
