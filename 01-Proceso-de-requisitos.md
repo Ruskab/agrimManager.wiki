@@ -20,9 +20,7 @@
 * Developer
 
 #### Glosario de términos
-* Intervention
-* Repairing Pack
-* Caffe
+[glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
 ##### Gestión de vehículos
 ![Casos de uso](https://user-images.githubusercontent.com/16058725/54843577-fe9d2500-4cd4-11e9-90c5-cf276b8abe64.png)
