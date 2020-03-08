@@ -20,20 +20,34 @@ Define las responsabilidades y el comportamiento de un individuo o conjunto de i
 Una unidad de trabajo que puede ser realizada por un rol individual y que produce un resultado en el contexto del proyecto.
 
 ## Disciplina del Modelado del dominio
-Consiste en describir los conceptos mas importantes del contexto en el que esta la aplicación. Como los objetos de negocio que representan cosas que son manipuladas en un negocio, objetos del mundo real de los que la aplicación tiene que hacer seguimiento y los eventos que ocurrirán o han ocurrido. Todo ello para comprender la estructura y dinámica de la organización en la que el sistema se desarrollará, comprender los problemas actuales de la organización
-destino e identificar mejoras potenciales, asegurar que clientes, usuarios finales y desarrolladores
-tienen una comprensión común de la organización destino y obtener los requisitos del sistema para apoyar a la
-organización de destino. **(modificar descripcion)**
+`Consiste en describir los conceptos mas importantes del contexto en el que esta la aplicación. Como los objetos de negocio que representan cosas que son manipuladas en un negocio, objetos del mundo real de los que la aplicación tiene que hacer seguimiento y los eventos que ocurrirán o han ocurrido. Todo ello para comprender la estructura y dinámica de la organización en la que el sistema se desarrollará, comprender los problemas actuales de la organización`
+`destino e identificar mejoras potenciales, asegurar que clientes, usuarios finales y desarrolladores`
+`tienen una comprensión común de la organización destino y obtener los requisitos del sistema para apoyar a la`
+`organización de destino. **(modificar descripcion)**`
 
 Para ello se ha tenido una reunión con el responsable del taller donde me ha explicado como funciona el trabajo en el taller. Se han respetado el mismo vocabulario que usa el cliente para definir los objetos de dominio. y como salida de la actividad se han obtenido algunos diagramas, y el glosario de terminos.
 
 * [modelado del dominio](https://github.com/Ruskab/agrimManager/wiki/00-Modelado-del-dominio)
 
+## Disciplina de requisitos
+`Es el flujo de trabajo cuyo principal propósito es dirigir el desarrollo hacia el **sistema correcto** describiendo los requisitos del sistema de tal forma que se alcance el acuerdo entre el cliente, usuarios y desarrolladores sobre lo que el sistema debería hacer. /!\`
+
+
+`**Objetivos** Establecer y mantener el acuerdo con los clientes y otros implicados sobre lo que el sistema debería hacer
+Proveer a los desarrolladores del sistema con un mejor comprensión del los requisitos del sistema
+Definir los límites del sistema
+Proveer las bases para planificar los contenidos técnicos de cada iteración /!\`
+
+### 1 Encontrar actores y casos de uso
+
+`Encontrar actores, consiste en encontrar entidades externas que interactuan directamente con el sistema, y encontrar casos de uso, es realizar una especificación de secuencias de acciones, incluyendo variaciones, que el sistema puede realizar y que dan un resultado observable de interés a un actor particular. descritos a alto nivel`
+
+### 2 Priorizar casos de uso
+
+* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Arequirements)
+
 ## Disciplina de analisis
 * [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Aanalisis)
-
-## Disciplina de requisitos
-* [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Arequirements)
 
 ## Disciplina de diseño
 * [Actividades](https://github.com/Ruskab/agrimManager/projects/1?card_filter_query=label%3Adesign)
