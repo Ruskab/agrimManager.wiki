@@ -12,6 +12,7 @@
 
 ### Salidas
 * [Modelo de casos de uso](https://docs.google.com/spreadsheets/d/1oV5wnmogPT0Dl2e4vmq_Z2tCWg-E7myujubSwzxhTO0/edit?usp=sharing)
+* [Modelo de casos de uso como un todo]()
 * [Actores](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 * [glosario de terminos](https://docs.google.com/spreadsheets/d/122eBWY95u-lPzWvyNgP4WQYnPLFpp1nOyE9RR-TqE_k/edit?usp=sharing)
 
