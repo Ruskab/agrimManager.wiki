@@ -4,7 +4,7 @@ Flujo de trabajo en el que se analizan los requisitos del proceso anterior de re
 En este proceso empezamos a partir el código que hará falta en distintas clases a alto nivel. (Nombre de clases y nombre de métodos). Consta de las siguientes actividades:
 
 
-##Modelo de analisis
+## Modelo de analisis
 
 
 
