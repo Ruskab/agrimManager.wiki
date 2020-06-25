@@ -3,7 +3,7 @@
 ## Modelo de casos de uso
 * [todos los casos de uso](https://github.com/Ruskab/agrimManager/blob/develop/documentation/requiremets/usecases/usecases.adoc)
 * [diagrama de contexto](https://github.com/Ruskab/agrimManager/blob/develop/documentation/requiremets/contextDiagram/contextDiagram.adoc)
-* [Prototipo interfaz de usuario](https://user-images.githubusercontent.com/16058725/57192281-f4ef1a00-6f2e-11e9-883e-0b873a67428b.png)
+* [Prototipo interfaz de usuario]()
 
 
 ## 1 Encontrar actores y casos de uso
