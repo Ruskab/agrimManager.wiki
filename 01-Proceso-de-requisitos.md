@@ -40,7 +40,7 @@ Basicamente el CRUD de la entidad cliente. Esto ha servido para poder establecer
 * [issue 102](https://github.com/Ruskab/agrimManager/issues/102)
 
 ### Salidas
-* [Ejemplo RQ4](https://user-images.githubusercontent.com/16058725/57192150-7fcf1500-6f2d-11e9-8f2b-3c6e1bb2f63f.png)
+* [Especificaciones de casos de uso](https://github.com/Ruskab/agrimManager/blob/develop/documentation/requiremets/usecases_specification/usecasesSpecifications.adoc)
 
 
 ## 4 Prototipar interfaz de usuario [Diseñador de interfaz de usuario]
