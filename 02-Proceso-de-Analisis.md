@@ -5,7 +5,8 @@ En este proceso empezamos a partir el código que hará falta en distintas clase
 
 
 ## Modelo de analisis
-
+* Clases de análisis
+* Paquetes de análisis
 
 
 ## 1 Analizar la arquitectura [Rol Arquitecto]
