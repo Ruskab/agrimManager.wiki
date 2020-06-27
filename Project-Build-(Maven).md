@@ -2,8 +2,9 @@
 Configuración por XML, por medio del archivo POM.xml
 
 ## Objetivos
-* Construcción y estructuración del proyecto
-* Manejo de dependencias
+* Construcción del proyecto
+* estructuración del proyecto (Archetypes)
+* Gestión de dependencias
 * Compilación
 
 ## Repositorio central de maven
