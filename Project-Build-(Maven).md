@@ -1,4 +1,5 @@
 # Maven
+[arquitectura java](https://www.arquitecturajava.com/que-es-un-maven-goal/)
 Configuración por XML, por medio del archivo POM.xml
 
 ## Objetivos
