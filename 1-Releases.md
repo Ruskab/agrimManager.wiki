@@ -17,3 +17,8 @@
 * para fusionar master con release-1.2 : `git reset --hard <commit-release-1.2>`
 * forzar la subida a remoto sin fast forward : `git push --force origin master`
 
+
+![image](https://user-images.githubusercontent.com/16058725/96366966-443d0080-114b-11eb-9112-e6b9f9e7ed2a.png)
+
+
+![image](https://user-images.githubusercontent.com/16058725/96366968-4b640e80-114b-11eb-9579-4dc1535a5858.png)
