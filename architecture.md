@@ -1,16 +1,24 @@
-# Arquitectura del software
 
-Primera versión de la arquitectura
-![arquitectura UML](https://user-images.githubusercontent.com/16058725/51445549-bbd7c480-1d06-11e9-95f6-61761ac0061e.png)
 
-# 4 + 1 Vistas de ...
+# Use cases view
 
-## Vista lógica
+[use cases view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/usecasesview/usecasesView.adoc)
 
-## Vista de componentes
+# Logical view
 
-## Vista de despliegue
+## Analysis view
 
-## Vista de procesos
 
-## Vista de casos de uso 
+
+## Design view
+
+[design view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/logicalview/designview/designView.adoc)
+
+# Implementation view
+
+[Implementation view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/implementationview/implementationView.adoc)
+
+# Deploy view
+
+[deploy view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/deployview/deployView.adoc)
+
