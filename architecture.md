@@ -6,12 +6,8 @@
 
 # Logical view
 
-## Analysis view
 
 [analysis view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/logicalview/analysisview/analisysView.adoc)
-
-
-## Design view
 
 [design view](https://github.com/Ruskab/agrimManager/blob/develop/documentation/logicalview/designview/designView.adoc)
 
